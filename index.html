@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Discover Dangcagan, Bukidnon | Official Tourism Portal</title>
+    <meta
+      name="description"
+      content="Official tourism landing page for the Municipality of Dangcagan, Bukidnon. Explore destinations, resorts, hotels, coffee shops, and local dining."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="container nav">
+        <a href="#home" class="brand" aria-label="Dangcagan Tourism Home">
+          <span class="brand-mark">DG</span>
+          <span class="brand-text">
+            <strong>Municipality of Dangcagan</strong>
+            <small>Official Tourism Portal &bull; Bukidnon</small>
+          </span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Toggle menu"
+          aria-controls="navMenu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#food-coffee">Food &amp; Coffee</a></li>
+          <li><a href="#highlights">Highlights</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-carousel" id="heroCarousel" aria-label="Dangcagan scenic background slideshow">
+          <div
+            class="hero-slide is-active"
+            role="img"
+            aria-label="Lush mountain landscape in Bukidnon"
+            style="background-image: url('https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1800&q=80')"
+          ></div>
+          <div
+            class="hero-slide"
+            role="img"
+            aria-label="Spring resort and calm water view"
+            style="background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1800&q=80')"
+          ></div>
+          <div
+            class="hero-slide"
+            role="img"
+            aria-label="Sunlit forest and nature trail"
+            style="background-image: url('https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1800&q=80')"
+          ></div>
+          <div
+            class="hero-slide"
+            role="img"
+            aria-label="Golden field and open provincial sky"
+            style="background-image: url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1800&q=80')"
+          ></div>
+        </div>
+
+        <div class="hero-carousel-controls" aria-label="Background slideshow controls">
+          <button
+            type="button"
+            class="hero-carousel-btn"
+            id="heroCarouselPrev"
+            aria-label="Show previous background image"
+          >
+            &#10094;
+          </button>
+          <div
+            class="hero-carousel-dots"
+            id="heroCarouselDots"
+            role="tablist"
+            aria-label="Select background image"
+          ></div>
+          <button
+            type="button"
+            class="hero-carousel-btn"
+            id="heroCarouselNext"
+            aria-label="Show next background image"
+          >
+            &#10095;
+          </button>
+        </div>
+
+        <div class="hero-layer hero-layer-a"></div>
+        <div class="hero-layer hero-layer-b"></div>
+        <div class="hero-layer hero-layer-c"></div>
+
+        <div class="container hero-content reveal">
+          <p class="hero-kicker">Municipality Tourism Office</p>
+          <h1>Discover Dangcagan, Bukidnon</h1>
+          <p class="hero-subtitle">
+            Experience calm spring resorts, welcoming local stays, and flavorful
+            coffee-and-dining spots in a municipality where nature and
+            hospitality come together.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#destinations">Explore Destinations</a>
+            <a class="btn btn-secondary" href="#food-coffee">Discover Food Spots</a>
+          </div>
+
+          <p class="hero-tagline">
+            Official tourism gateway to scenic rest, local flavor, and family-friendly experiences.
+          </p>
+        </div>
+
+        <div class="container hero-stats reveal">
+          <article class="stat-card">
+            <strong>Scenic</strong>
+            <span>Nature-inspired local escapes</span>
+          </article>
+          <article class="stat-card">
+            <strong>Welcoming</strong>
+            <span>Family and tourist-friendly places</span>
+          </article>
+          <article class="stat-card">
+            <strong>Accessible</strong>
+            <span>Municipality-level tourism information</span>
+          </article>
+        </div>
+
+        <div class="container hero-gallery reveal" aria-label="Scenic tourism photo highlights">
+          <figure class="hero-shot hero-shot-wide">
+            <img
+              src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80"
+              alt="Scenic mountain and community landscape"
+              loading="lazy"
+            />
+          </figure>
+          <figure class="hero-shot">
+            <img
+              src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80"
+              alt="Premium resort stay experience"
+              loading="lazy"
+            />
+          </figure>
+          <figure class="hero-shot">
+            <img
+              src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80"
+              alt="Cozy local coffee spot ambiance"
+              loading="lazy"
+            />
+          </figure>
+          <figure class="hero-shot">
+            <img
+              src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80"
+              alt="Tourist-friendly local dining"
+              loading="lazy"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <section class="section about reveal" id="about">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-label">About Dangcagan</p>
+            <h2>A Peaceful Municipal Destination in Bukidnon</h2>
+          </div>
+
+          <div class="about-layout">
+            <div class="about-copy">
+              <p>
+                Dangcagan, Bukidnon offers a refreshing municipal tourism experience shaped by
+                natural calm, warm community hospitality, and accessible local attractions.
+                Visitors can enjoy relaxing resort stays, convenient hotels, spring destinations,
+                and cozy coffee-and-dining spots ideal for families, groups, and solo travelers.
+              </p>
+              <p>
+                Through this official tourism portal, the Municipality of Dangcagan presents
+                curated destination information to support safe, enjoyable, and memorable visits.
+                Whether for quick stopovers or extended leisure trips, Dangcagan welcomes everyone
+                to explore its local charm.
+              </p>
+            </div>
+
+            <div class="about-cards">
+              <article class="about-card">
+                <h3>Municipal Tourism Vision</h3>
+                <p>
+                  Promote Dangcagan as a clean, scenic, and welcoming destination for meaningful
+                  local travel.
+                </p>
+              </article>
+              <article class="about-card">
+                <h3>Visitor Experience</h3>
+                <p>
+                  Encourage rest, exploration, and community-based hospitality through organized
+                  destination and dining information.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-soft reveal" id="destinations">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-label">Featured Destinations</p>
+            <h2>Resorts, Hotels, and Tourist Attractions</h2>
+            <p class="section-intro">
+              Explore accommodation and leisure spots across Dangcagan with key location and visitor details.
+            </p>
+          </div>
+          <div class="cards-grid" id="destinationsGrid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="food-coffee">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-label">Food and Coffee</p>
+            <h2>Local Cafes and Restaurants</h2>
+            <p class="section-intro">
+              Enjoy cozy coffee destinations and tourist-friendly dining locations in the municipality.
+            </p>
+          </div>
+          <div class="cards-grid" id="foodGrid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="section section-soft reveal" id="search-filter">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-label">Search and Filter</p>
+            <h2>Tourism and Dining Directory</h2>
+            <p class="section-intro">
+              Find listings quickly by category, destination type, or place name.
+            </p>
+          </div>
+
+          <div class="directory-controls">
+            <div class="search-wrap">
+              <label class="visually-hidden" for="searchInput">Search places</label>
+              <input
+                type="search"
+                id="searchInput"
+                placeholder="Search by name or category..."
+                autocomplete="off"
+              />
+            </div>
+
+            <div class="filter-buttons" id="filterButtons">
+              <button class="filter-btn active" data-filter="all" type="button">All</button>
+              <button class="filter-btn" data-filter="resorts" type="button">Resorts</button>
+              <button class="filter-btn" data-filter="hotels" type="button">Hotels</button>
+              <button class="filter-btn" data-filter="tourist-attractions" type="button">Tourist Attractions</button>
+              <button class="filter-btn" data-filter="coffee-shops" type="button">Coffee Shops</button>
+              <button class="filter-btn" data-filter="restaurants" type="button">Restaurants</button>
+            </div>
+          </div>
+
+          <p class="result-count" id="resultCount"></p>
+          <div class="cards-grid cards-grid-compact" id="filteredGrid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="section highlights reveal" id="highlights">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-label">Tourism Highlights</p>
+            <h2>Why Visitors Enjoy Dangcagan</h2>
+          </div>
+
+          <div class="highlight-grid">
+            <article class="highlight-card">
+              <div class="highlight-photo">
+                <img
+                  src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=1000&q=80"
+                  alt="Family-friendly outdoor activity"
+                  loading="lazy"
+                />
+              </div>
+              <div class="highlight-copy">
+                <span class="highlight-index">01</span>
+                <h3>Family-Friendly Locations</h3>
+                <p>Comfortable destinations suitable for children and group visits.</p>
+              </div>
+            </article>
+            <article class="highlight-card">
+              <div class="highlight-photo">
+                <img
+                  src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1000&q=80"
+                  alt="Relaxing premium resort architecture"
+                  loading="lazy"
+                />
+              </div>
+              <div class="highlight-copy">
+                <span class="highlight-index">02</span>
+                <h3>Relaxing Resort Stays</h3>
+                <p>Leisure-focused resort options for rest, occasions, and weekend getaways.</p>
+              </div>
+            </article>
+            <article class="highlight-card">
+              <div class="highlight-photo">
+                <img
+                  src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1000&q=80"
+                  alt="Specialty coffee experience"
+                  loading="lazy"
+                />
+              </div>
+              <div class="highlight-copy">
+                <span class="highlight-index">03</span>
+                <h3>Cozy Coffee Destinations</h3>
+                <p>Inviting coffee shops with casual, trendy, and tourist-friendly ambiance.</p>
+              </div>
+            </article>
+            <article class="highlight-card">
+              <div class="highlight-photo">
+                <img
+                  src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1000&q=80"
+                  alt="Tourist-friendly dining table setup"
+                  loading="lazy"
+                />
+              </div>
+              <div class="highlight-copy">
+                <span class="highlight-index">04</span>
+                <h3>Tourist-Friendly Dining</h3>
+                <p>Accessible food spots with dine-in, takeout, and quick meal options.</p>
+              </div>
+            </article>
+            <article class="highlight-card">
+              <div class="highlight-photo">
+                <img
+                  src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1000&q=80"
+                  alt="Nature-inspired green destination"
+                  loading="lazy"
+                />
+              </div>
+              <div class="highlight-copy">
+                <span class="highlight-index">05</span>
+                <h3>Nature-Inspired Attractions</h3>
+                <p>Refreshing spring and outdoor experiences connected to local landscapes.</p>
+              </div>
+            </article>
+            <article class="highlight-card">
+              <div class="highlight-photo">
+                <img
+                  src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1000&q=80"
+                  alt="Welcoming local hospitality"
+                  loading="lazy"
+                />
+              </div>
+              <div class="highlight-copy">
+                <span class="highlight-index">06</span>
+                <h3>Welcoming Hospitality</h3>
+                <p>Community warmth and a relaxed provincial atmosphere for every traveler.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <section class="contact-section reveal" id="contact">
+      <div class="container contact-grid">
+        <article class="contact-card">
+          <h3>Dangcagan Tourism Office</h3>
+          <p>Official municipal tourism information and visitor support.</p>
+        </article>
+        <article class="contact-card">
+          <h3>Contact Details</h3>
+          <p>Phone: +63 000 000 0000</p>
+          <p>Email: tourism@dangcagan.gov.ph</p>
+        </article>
+        <article class="contact-card">
+          <h3>Municipality Address</h3>
+          <p>Municipal Hall, Dangcagan, Bukidnon, Philippines</p>
+        </article>
+        <article class="contact-card">
+          <h3>Social Link</h3>
+          <p>Facebook: fb.com/dangcagantourism</p>
+        </article>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>Municipality of Dangcagan, Bukidnon &bull; Official Tourism Portal</p>
+        <p>&copy; <span id="year"></span> Municipality of Dangcagan. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
