@@ -46,7 +46,7 @@ const destinationListingsRaw = [
 // Structured tourism data for food and coffee spots.
 const foodListingsRaw = [
   {
-    name: "TimeOut Coffee Dangcagan",
+    name: "TimeOut Coffee",
     rating: 4.5,
     reviews: 4,
     priceRange: "\u20B11\u2013500",
@@ -63,26 +63,6 @@ const foodListingsRaw = [
     parking: "Free street parking",
     image:
       "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80"
-  },
-  {
-    name: "Tara Kape?",
-    rating: 5.0,
-    reviews: 1,
-    category: "Coffee Shop",
-    address: "J253+M6X, Poblacion, Dangcagan, Bukidnon",
-    serviceOptions: ["Takeout", "Dine-in"],
-    highlights: ["Great coffee", "Great dessert"],
-    popularFor: ["Solo dining"],
-    offerings: ["Coffee", "Quick bite", "Small plates"],
-    diningOptions: ["Brunch", "Lunch", "Dinner", "Dessert"],
-    amenities: ["Restroom"],
-    atmosphere: ["Casual", "Cozy", "Trendy"],
-    crowd: ["Groups", "Tourists"],
-    planning: ["Accepts reservations"],
-    children: ["Good for kids"],
-    parking: "Free street parking",
-    image:
-      "https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=1200&q=80"
   },
   {
     name: "Tito Bogz Sizzlers and Comfort Foods",
